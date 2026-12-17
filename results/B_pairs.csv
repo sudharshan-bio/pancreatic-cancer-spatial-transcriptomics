@@ -1,0 +1,4 @@
+ligand,receptor,n_ligand,n_receptor,rho
+CXCL12,CXCR4,7,12,
+TGFB1,TGFBR2,83,10,0.04188555358024229
+MIF,CD74,6,182,
